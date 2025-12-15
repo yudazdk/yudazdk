@@ -1,16 +1,23 @@
-## Hi there 👋
+# Yehuda Tzadik
 
-<!--
-**yudazdk/yudazdk** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Senior Frontend / Full-Stack Engineer  
+React • TypeScript • Business Automation • APIs
 
-Here are some ideas to get you started:
+## About
+I build production-grade frontend systems and business automation solutions.
+My focus is on reliability, performance, and real-world usability.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tech Stack
+- React, TypeScript, JavaScript
+- Ant Design, Tailwind
+- Node.js, REST APIs
+- Business automation (Make, integrations)
+- Git, Linux
+
+## What I care about
+- Clean, maintainable code
+- System thinking
+- Automation that can be trusted
+
+## Links
+- LinkedIn: https://www.linkedin.com/in/yudazdk/
